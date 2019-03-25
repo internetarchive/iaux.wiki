@@ -175,3 +175,15 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
 
+### `range-Maker`
+
+**classes:** Its current css class is `range-maker`
+
+**Used for:** Sorting collection based on title name or creatorName with letters
+
+**location:** https://archive.org/details/uoftpreservation?sort=titleSorter
+
+**location:** https://archive.org/details/uoftpreservation?sort=creatorSorter
+
+
+![Ranger](https://user-images.githubusercontent.com/24868289/54952638-bbe28380-4f46-11e9-9bb3-6908effceac7.png)
