@@ -104,16 +104,32 @@ Screens less than equal to 991px <br>
 ![Screen Shot 2019-03-26 at 12 02 12 AM](https://user-images.githubusercontent.com/30471843/54946331-de33cb80-4f5d-11e9-81c2-57ee3846277b.png)
 
 
+### `time-graph`
+
+**classes:** Its current css class is `time-graf`
+
+**Used for:** Graphing the number of results for each year. Used in the [column-facet](#column-facet) component when searched by TV news captions.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 1 35 20 AM](https://user-images.githubusercontent.com/30471843/54950507-6ec2d980-4f67-11e9-986f-98aa7b263252.png)
+
 ### `column-facet`
 
 **classes:** Its current css class is `columns-facets`
 
-**Used for:** Displaying count of search results and filtering search results. Includes the [result-counter](#result-counter) component.
+**Used for:** Displaying count of search results, a time graph (if searched by TV news captions) and filtering search results. Includes the [result-counter](#result-counter) and [time-graph](#time-graph) component (if searched by TV captions).
 
-**location:** https://archive.org/search.php?query=hello%20world
+**locations:** https://archive.org/search.php?query=hello%20world, https://archive.org/search.php?query=hello%20world&sin=TXT, https://archive.org/details/tv?q=hello%20world
 
-![Screen Shot 2019-03-26 at 12 02 00 AM](https://user-images.githubusercontent.com/30471843/54947046-69fa2780-4f5f-11e9-9704-8bf5244dfbcd.png)
+Search by metadata<br>
+![Screen Shot 2019-03-26 at 12 02 00 AM](https://user-images.githubusercontent.com/30471843/54947046-69fa2780-4f5f-11e9-9704-8bf5244dfbcd.png)<br>
 
+Search by text<br>
+![Screen Shot 2019-03-26 at 1 20 56 AM](https://user-images.githubusercontent.com/30471843/54949596-741f2480-4f65-11e9-8316-7e49ff1e0f02.png)<br>
+
+Search by TV news captions<br>
+![Screen Shot 2019-03-26 at 1 29 17 AM](https://user-images.githubusercontent.com/30471843/54950136-982f3580-4f66-11e9-8f1a-b455652f0cda.png)<br>
 
 ### `search-bar`
 
@@ -121,7 +137,7 @@ Screens less than equal to 991px <br>
 
 **Used for:** Containing the search bar, go button and search options radio buttons(when searched by metadata or text-contents). Used in the [search-container](#search-container) component.
 
-**location:** https://archive.org/search.php?query=hello%20world, https://archive.org/details/tv?q=hello%20world
+**locations:** https://archive.org/search.php?query=hello%20world, https://archive.org/details/tv?q=hello%20world
 
 ![Screen Shot 2019-03-26 at 1 00 43 AM](https://user-images.githubusercontent.com/30471843/54948421-9bc0bd80-4f62-11e9-96a6-6f92b8c18efc.png)
 
@@ -147,4 +163,4 @@ Screens less than equal to 991px <br>
 
 **location:** https://archive.org/search.php?query=hello%20world
 
-![Screen Shot 2019-03-26 at 1 08 58 AM](https://user-images.githubusercontent.com/30471843/54948961-edb61300-4f63-11e9-9e96-ba34f384f76b.png)
+![Screen Shot 2019-03-26 at 1 10 09 AM](https://user-images.githubusercontent.com/30471843/54950631-b2b5de80-4f67-11e9-9600-095ddfa1ddc1.png)
