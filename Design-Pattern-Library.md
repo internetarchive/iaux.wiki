@@ -206,4 +206,14 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-58-21](https://user-images.githubusercontent.com/32803230/54951888-b26b1280-4f6a-11e9-9f80-670b94abc74d.png)
 
+### `nav-tophat`
+
+**classes:** Its current css classe is `in` and id `nav-tophat`
+
+**Used for:** The top section of navbar. This is visible on clicking any icon on navbar-main
+
+**location:** https://archive.org/
+
+![Screenshot from 2019-03-26 01-59-52](https://user-images.githubusercontent.com/32803230/54951982-e80ffb80-4f6a-11e9-8f8a-cc3a20b3d9fc.png)
+
 
