@@ -1,10 +1,32 @@
-The design pattern library, audits all the different types of components that exist in the existing Archive.org codebase.
+Looking for an easy way to get started and contribute to Archive.org? Help us document the existing UI components on Archive.org!
 
-Eventually, we'd love to move these components into the iaux repo.
 
-Inspired by [Wikimedia's style guide]( https://design.wikimedia.org/style-guide/visual-style.html ) and https://github.com/internetarchive/openlibrary/wiki/Design-Pattern-Library.
+## Goal
+Archive.org has _tons_ of discrete UI elements which are not yet components in this repo. This `Design Pattern Library` audits all the different types of visual UI components that exist on the live Archive.org website so that they may eventually be converted into isolated React components within this `iaux` repo.
 
-Note: 
+## Inspiration
+Inspired by [Wikimedia's style guide]( https://design.wikimedia.org/style-guide/visual-style.html ) and [Open Library's Design Pattern Library](https://github.com/internetarchive/openlibrary/wiki/Design-Pattern-Library).
+
+## Notes
+
 1. This list is unstable and likely to change at any given time, while we refactor the frontend UI.
 If you want to help us document components, please jump in with your image uploads and documenting where these components are in use!
 2. We are not looking for design changes at the current moment of time and rather would like to focus on making components easier to create. For consistency, try not to design components on a per page basis!
+
+## How to Contribute
+Can you help us document one of them and contribute docs to our Archive.org Design Pattern Library?
+
+This is an example of a UI component on openlibrary.org (one of our other projects). 
+![Screen Shot 2019-03-25 at 10 27 28AMPDT](https://user-images.githubusercontent.com/978325/54941943-4e553980-4eeb-11e9-8d04-6d1c5ad9a64f.png)
+
+The documentation for the UI component includes:
+- a `name` — in this case it’s called `Decorated-Carousel`
+- a `screenshot` of the UI component
+- a `short description` of what the component is
+- an `example URL` where it can be found on the website
+
+## Frequently Asked Questions
+_- How do I choose a name?_
+> If you look through the website’s css/html, you may see a class name which describes the component. This is probably the right name to include in the docs for the component, even if it’s not the best name — if you have a suggestion for a better name, *please include both*! It’s important to include the CSS name(s) (even if it’s not the best name) because this is what will help us find the component in our code.
+_- How do I know what’s a component?_
+> Generally, a component will be a visual element which occurs repeatedly on the website (like a special button, a dropdown menu, a box containing download options, etc)
