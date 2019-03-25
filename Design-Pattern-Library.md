@@ -248,6 +248,28 @@ Search by TV news captions<br>
 ![Screen Shot 2019-03-26 at 3 27 01 AM](https://user-images.githubusercontent.com/30471843/54956837-0a0f7b00-4f77-11e9-9c5b-a5e8afc0d86f.png)
 
 
+### `reviews`
+
+**classes:** Its current css class is `reviews`.
+
+**Used for:** Displaying the reviews of the media.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 35 15 AM](https://user-images.githubusercontent.com/30471843/54957271-4394b600-4f78-11e9-9e97-25bea84b5ec2.png)
+
+
+### `also-found`
+
+**classes:** Its current css classes are `container` and `container-ia width-max`.
+
+**Used for:** Suggesting similar media to a user, based on metadata.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 41 00 AM](https://user-images.githubusercontent.com/30471843/54957515-03820300-4f79-11e9-86de-79d166c7f1fb.png)
+
+
 ### `forum-table`
 
 **classes:** Its current css classes are `table`, `table-striped`, `table-condensed` and `table-hover`
