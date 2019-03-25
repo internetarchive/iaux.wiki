@@ -175,8 +175,3 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
 
-### `rangeMaker
-**classes:** Its present class is `range-maker`
-**Usage:** You can use it to filter your sorted collections
-**Locations:** https://archive.org/details/uoftpreservation?sort=titleSorter and https://archive.org/details/uoftpreservation?sort=creatorSorter
-https://internetarchive.slack.com/archives/CCD6SB4ES/p1553545911168500
