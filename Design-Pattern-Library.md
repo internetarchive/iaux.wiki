@@ -184,3 +184,14 @@ Search by TV news captions<br>
 **location:** https://archive.org/
 
 ![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
+
+### `nav-about`
+
+**classes:** Its current css classes are `nav-abouts`
+
+**Used for:** The about section of the navigation bar
+
+**location:** https://archive.org/
+
+![Screenshot from 2019-03-26 01-52-52](https://user-images.githubusercontent.com/32803230/54951563-f7427980-4f69-11e9-8954-40342777c851.png)
+
