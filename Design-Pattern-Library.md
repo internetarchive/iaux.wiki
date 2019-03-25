@@ -45,7 +45,7 @@ This is actually kind of a hack, sorry! You can't drag screenshots directly into
 3. When you drag and drop your screenshot into the issue, it should appear as something like `![Screen Shot 2019-03-25 at 10 50 00AMPDT](https://user-images.githubusercontent.com/978325/54942862-3aaad280-4eed-11e9-8f53-04e734db45ce.png)`
 4. Copy this snippet and paste it into this Design Pattern Library in the appropriate section for the component you are documenting.
 
-## Components of Archive.org
+## UI Components of Archive.org
 
 ### `searchResultCard--collection`
 
