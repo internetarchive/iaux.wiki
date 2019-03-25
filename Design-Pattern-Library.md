@@ -14,16 +14,18 @@ If you want to help us document components, please jump in with your image uploa
 2. We are not looking for design changes at the current moment of time and rather would like to focus on making components easier to create. For consistency, try not to design components on a per page basis!
 
 ## How to Contribute
-Can you help us document one of them and contribute docs to our Archive.org Design Pattern Library?
+Want to help us document one of Archive.org's UI components for our `Design Pattern Library`?
 
+### Example
 This is an example of a UI component on openlibrary.org (one of our other projects). 
 ![Screen Shot 2019-03-25 at 10 27 28AMPDT](https://user-images.githubusercontent.com/978325/54941943-4e553980-4eeb-11e9-8d04-6d1c5ad9a64f.png)
 
-The documentation for the UI component includes:
-- a `name` — in this case it’s called `Decorated-Carousel`
-- a `screenshot` of the UI component
-- a `short description` of what the component is
-- an `example URL` where it can be found on the website
+### Adding a Component
+The documentation for a UI component includes:
+- a `name` — in this case it’s called `Decorated-Carousel` (required)
+- a `location` (required) which is an example URL or page where the component may be found on the website
+- a `short description` (optional) of what the component is
+- a `screenshot` of the UI component (required)
 
 ## Frequently Asked Questions
 
