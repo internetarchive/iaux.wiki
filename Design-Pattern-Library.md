@@ -342,3 +342,13 @@ Search by TV news captions<br>
 **Location:**  https://archive.org/details/@mekarpeles
 
 ![Screenshot from 2019-03-26 03-25-23](https://user-images.githubusercontent.com/32803230/54956852-0f6cc580-4f77-11e9-9f9a-3fea83b974c1.png)
+
+### `details-table`
+
+**classes:** It comprises of the following CSS classes `ikind in` and id `ikind--publicdate`
+
+**Description:** Table on the details page
+
+**Location:**  https://archive.org/details/@mekarpeles
+
+![Screenshot from 2019-03-26 03-35-46](https://user-images.githubusercontent.com/32803230/54957295-57401c80-4f78-11e9-8ef5-34dda0c30b44.png)
