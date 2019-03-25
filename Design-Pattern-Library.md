@@ -55,3 +55,50 @@ This is actually kind of a hack, sorry! You can't drag screenshots directly into
 
 ![Screen Shot 2019-03-25 at 10 50 00AMPDT](https://user-images.githubusercontent.com/978325/54942862-3aaad280-4eed-11e9-8f53-04e734db45ce.png)
 
+
+### `sort-bar`
+
+**classes:** Its current css class is `sortbar`
+
+**Used for:** Sorting search results based on the selected parameter and changing search results display (either 'show as thumbnails' or 'show as lists')
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+Screens greater than 991px
+![Screen Shot 2019-03-25 at 11 26 08 PM](https://user-images.githubusercontent.com/30471843/54945602-41bcf980-4f5c-11e9-9257-2f1f1aa813b6.png)
+
+Screens less than equal to 991px <br>
+![Screen Shot 2019-03-25 at 11 24 27 PM](https://user-images.githubusercontent.com/30471843/54945940-05d66400-4f5d-11e9-9e55-ea50468a7257.png)
+
+
+### `searchResultCard--media`
+
+**classes:** Its current css classes are `item-ia` and `hov`
+
+**Used for:** Displaying media results in search results
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-25 at 11 37 10 PM](https://user-images.githubusercontent.com/30471843/54946146-754c5380-4f5d-11e9-9853-8af6d04c57b5.png)
+
+
+### `searchResultCard--account`
+
+**classes:** Its current css classes are `item-ia` and `account-ia`
+
+**Used for:** Displaying account results in search results
+
+**location:** https://archive.org/details/@hello_world_hello
+
+![Screen Shot 2019-03-25 at 11 53 31 PM](https://user-images.githubusercontent.com/30471843/54946259-b3e20e00-4f5d-11e9-8b27-9e0402bb2e38.png)
+
+
+### `result-counter`
+
+**classes:** Its current css classes is `co-top-row`
+
+**Used for:** Displaying count of search results
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 12 02 12 AM](https://user-images.githubusercontent.com/30471843/54946331-de33cb80-4f5d-11e9-81c2-57ee3846277b.png)
