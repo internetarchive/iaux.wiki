@@ -164,3 +164,13 @@ Search by TV news captions<br>
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-26 at 1 10 09 AM](https://user-images.githubusercontent.com/30471843/54950631-b2b5de80-4f67-11e9-9600-095ddfa1ddc1.png)
+
+### `forum-table`
+
+**classes:** Its current css classes are `table`, `table-striped`, `table-condensed` and `table-hover`
+
+**Used for:** Displaying list of community forum posts
+
+**location:** https://archive.org/details/opensource_movies&tab=forum
+
+![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
