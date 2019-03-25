@@ -195,13 +195,4 @@ Search by TV news captions<br>
 
 **Used for:** sharing the various components types(collection and Items) with help of thirdparties
 
-**location:** ![shareComponent](https://user-images.githubusercontent.com/24868289/54954069-0d404200-4f4a-11e9-8a06-fb841a8482d2.png)
-
-### `shareModal`
-
-**classes:** It encompasses different elements each with their classes
-**Description:** It is container for different elements like <`button`> etc
-
-**Used for:** sharing the various components types(collection and Items) with help of thirdparties
-
 ![shareComponent](https://user-images.githubusercontent.com/24868289/54954069-0d404200-4f4a-11e9-8a06-fb841a8482d2.png)
