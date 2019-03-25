@@ -332,3 +332,13 @@ Search by TV news captions<br>
 **Location:**  https://archive.org/details/@mekarpeles
 
 ![Screenshot from 2019-03-26 03-15-17](https://user-images.githubusercontent.com/32803230/54956252-886b1d80-4f75-11e9-8334-5cc52b842889.png)
+
+### `detail-icon`
+
+**classes:** It comprises of the following CSS classes `item-ia` and `hov`
+
+**Description:** Individual item of the details page.
+
+**Location:**  https://archive.org/details/@mekarpeles
+
+![Screenshot from 2019-03-26 03-25-23](https://user-images.githubusercontent.com/32803230/54956852-0f6cc580-4f77-11e9-9f9a-3fea83b974c1.png)
