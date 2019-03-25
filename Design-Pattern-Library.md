@@ -45,8 +45,11 @@ This is actually kind of a hack, sorry! You can't drag screenshots directly into
 
 ## Components of Archive.org
 
-### Search Results
+### `searchResultCard--collection`
 
-**`searchResultCard--collection`**
+**classes:** It's current css classes are `item-ia` and `collection-ia`
 
-It's current css classes are `item-ia` and `collection-ia`
+**location:** It can be found on https://archive.org homepage
+
+![Screen Shot 2019-03-25 at 10 50 00AMPDT](https://user-images.githubusercontent.com/978325/54942862-3aaad280-4eed-11e9-8f53-04e734db45ce.png)
+
