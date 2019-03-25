@@ -95,10 +95,21 @@ Screens less than equal to 991px <br>
 
 ### `result-counter`
 
-**classes:** Its current css classes is `co-top-row`
+**classes:** Its current css class is `co-top-row`
 
-**Used for:** Displaying count of search results
+**Used for:** Displaying count of search results. Used in the [column-facet](#column-facet) component.
 
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-26 at 12 02 12 AM](https://user-images.githubusercontent.com/30471843/54946331-de33cb80-4f5d-11e9-81c2-57ee3846277b.png)
+
+
+### `column-facet`
+
+**classes:** Its current css class is `columns-facets`
+
+**Used for:** Displaying count of search results and filtering search results. Includes the [result-counter](#result-counter) component.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 12 02 00 AM](https://user-images.githubusercontent.com/30471843/54947046-69fa2780-4f5f-11e9-9704-8bf5244dfbcd.png)
