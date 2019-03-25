@@ -270,6 +270,50 @@ Search by TV news captions<br>
 ![Screen Shot 2019-03-26 at 3 41 00 AM](https://user-images.githubusercontent.com/30471843/54957515-03820300-4f79-11e9-86de-79d166c7f1fb.png)
 
 
+### `favourite-button`
+
+**classes:** Its current css classes are `favorite-button` and `button`.
+
+**Used for:** Favouriting a media
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 47 44 AM](https://user-images.githubusercontent.com/30471843/54957992-58724900-4f7a-11e9-94f5-a8a7a3429f6a.png)
+
+
+### `share-button`
+
+**classes:** Its current css class is `button` and id is `share-button`.
+
+**Used for:** Getting social links to share the media
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 47 52 AM](https://user-images.githubusercontent.com/30471843/54958093-a6874c80-4f7a-11e9-8fd5-1b119bc3e67b.png)
+
+
+### `flag-button`
+
+**classes:** Its current css class is `button` and id is `flag-button`.
+
+**Used for:** Revealing a list of options for flagging a media
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 48 00 AM](https://user-images.githubusercontent.com/30471843/54958176-e64e3400-4f7a-11e9-8494-0480a489c490.png)
+
+
+### `flag-menu`
+
+**classes:** Its current css class is `dropdown-menu` and id is `flag-popover`.
+
+**Used for:** Listing options for flagging a media.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 56 57 AM](https://user-images.githubusercontent.com/30471843/54958284-388f5500-4f7b-11e9-92f8-578d0f367857.png)
+
+
 ### `forum-table`
 
 **classes:** Its current css classes are `table`, `table-striped`, `table-condensed` and `table-hover`
