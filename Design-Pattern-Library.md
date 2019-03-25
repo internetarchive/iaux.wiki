@@ -75,11 +75,22 @@ Screens less than equal to 991px <br>
 
 **classes:** Its current css classes are `item-ia` and `hov`
 
-**Used for:** Displaying media results in search results
+**Used for:** Displaying media results in search results. Includes the [statbar](#statbar) component.
 
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-25 at 11 37 10 PM](https://user-images.githubusercontent.com/30471843/54946146-754c5380-4f5d-11e9-9853-8af6d04c57b5.png)
+
+
+### `statbar`
+
+**classes:** Its current css class is `statbar` 
+
+**Used for:** Displaying media, viewing, favourite and comment stats. Used in the [searchResultCard--media](#searchResultCard--media) component.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 2 48 03 AM](https://user-images.githubusercontent.com/30471843/54954839-a6cf1a00-4f71-11e9-8ff9-d13eed6cbdc2.png)
 
 
 ### `searchResultCard--account`
