@@ -175,45 +175,8 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
 
-### `nav-bar`
-
-**classes:** Its current css classes are `navbar`, `navbar-inverse` and `navbar-static-top`
-
-**Used for:** The top navigation bar of the website
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
-
-### `nav-about`
-
-**classes:** Its current css classes are `nav-abouts`
-
-**Used for:** The about section of the navigation bar
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-52-52](https://user-images.githubusercontent.com/32803230/54951563-f7427980-4f69-11e9-8954-40342777c851.png)
-
-
-### `nav-main`
-
-**classes:** Its current css classes are `nav`, `navbar-nav` and `navbar-main`
-
-**Used for:** The main section of the top nav-bar
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-58-21](https://user-images.githubusercontent.com/32803230/54951888-b26b1280-4f6a-11e9-9f80-670b94abc74d.png)
-
-### `nav-tophat`
-
-**classes:** Its current css classe is `in` and id `nav-tophat`
-
-**Used for:** The top section of navbar. This is visible on clicking any icon on navbar-main
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-59-52](https://user-images.githubusercontent.com/32803230/54951982-e80ffb80-4f6a-11e9-8f8a-cc3a20b3d9fc.png)
-
-
+### `rangeMaker
+**classes:** Its present class is `range-maker`
+**Usage:** You can use it to filter your sorted collections
+**Locations:** https://archive.org/details/uoftpreservation?sort=titleSorter and https://archive.org/details/uoftpreservation?sort=creatorSorter
+https://internetarchive.slack.com/archives/CCD6SB4ES/p1553545911168500
