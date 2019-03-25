@@ -188,43 +188,20 @@ Search by TV news captions<br>
 
 ![Ranger](https://user-images.githubusercontent.com/24868289/54952638-bbe28380-4f46-11e9-9bb3-6908effceac7.png)
 
-### `nav-bar`
+### `shareModal`
 
-**classes:** Its current css classes are `navbar`, `navbar-inverse` and `navbar-static-top`
+**classes:** It encompasses different elements each with their classes
+**Description:** It is container for different elements like <`button`> etc
 
-**Used for:** The top navigation bar of the website
+**Used for:** sharing the various components types(collection and Items) with help of thirdparties
 
-**location:** https://archive.org/
+**location:** ![shareComponent](https://user-images.githubusercontent.com/24868289/54954069-0d404200-4f4a-11e9-8a06-fb841a8482d2.png)
 
-![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
+### `shareModal`
 
-### `nav-about`
+**classes:** It encompasses different elements each with their classes
+**Description:** It is container for different elements like <`button`> etc
 
-**classes:** Its current css classes are `nav-abouts`
+**Used for:** sharing the various components types(collection and Items) with help of thirdparties
 
-**Used for:** The about section of the navigation bar
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-52-52](https://user-images.githubusercontent.com/32803230/54951563-f7427980-4f69-11e9-8954-40342777c851.png)
-
-
-### `nav-main`
-
-**classes:** Its current css classes are `nav`, `navbar-nav` and `navbar-main`
-
-**Used for:** The main section of the top nav-bar
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-58-21](https://user-images.githubusercontent.com/32803230/54951888-b26b1280-4f6a-11e9-9f80-670b94abc74d.png)
-
-### `nav-tophat`
-
-**classes:** Its current css classe is `in` and id `nav-tophat`
-
-**Used for:** The top section of navbar. This is visible on clicking any icon on navbar-main
-
-**location:** https://archive.org/
-
-![Screenshot from 2019-03-26 01-59-52](https://user-images.githubusercontent.com/32803230/54951982-e80ffb80-4f6a-11e9-8f8a-cc3a20b3d9fc.png)
+**location:** ![shareComponent](https://user-images.githubusercontent.com/24868289/54954069-0d404200-4f4a-11e9-8a06-fb841a8482d2.png)
