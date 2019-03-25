@@ -322,3 +322,13 @@ Search by TV news captions<br>
 **location:** https://archive.org/
 
 ![Screenshot from 2019-03-26 01-59-52](https://user-images.githubusercontent.com/32803230/54951982-e80ffb80-4f6a-11e9-8f8a-cc3a20b3d9fc.png)
+
+### `welcome-container`
+
+**classes:** It comprises of the following CSS classes `welcome`, `container`, `container-ia width-max` and `account-uniform`
+
+**Description:** Welcome container in details page
+
+**Location:**  https://archive.org/details/@mekarpeles
+
+![Screenshot from 2019-03-26 03-15-17](https://user-images.githubusercontent.com/32803230/54956252-886b1d80-4f75-11e9-8334-5cc52b842889.png)
