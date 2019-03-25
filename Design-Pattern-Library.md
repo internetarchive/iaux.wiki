@@ -29,11 +29,11 @@ The documentation for the UI component includes:
 
 ### _How do I choose a name?_
 
-> If you look through the website’s css/html, you may see a class name which describes the component. This is probably the right name to include in the docs for the component, even if it’s not the best name — if you have a suggestion for a better name, *please include both*! It’s important to include the CSS name(s) (even if it’s not the best name) because this is what will help us find the component in our code.
+If you look through the website’s css/html, you may see a class name which describes the component. This is probably the right name to include in the docs for the component, even if it’s not the best name — if you have a suggestion for a better name, *please include both*! It’s important to include the CSS name(s) (even if it’s not the best name) because this is what will help us find the component in our code.
 
 ### _How do I know what’s a component?_
 
-> Generally, a component will be a visual element which occurs repeatedly on the website (like a special button, a dropdown menu, a box containing download options, etc)
+Generally, a component will be a visual element which occurs repeatedly on the website (like a special button, a dropdown menu, a box containing download options, etc)
 
 ### _How do I add a screenshot!?_
 
