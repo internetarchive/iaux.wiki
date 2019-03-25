@@ -26,10 +26,27 @@ The documentation for the UI component includes:
 - an `example URL` where it can be found on the website
 
 ## Frequently Asked Questions
-_- How do I choose a name?_
+
+### _How do I choose a name?_
 
 > If you look through the website’s css/html, you may see a class name which describes the component. This is probably the right name to include in the docs for the component, even if it’s not the best name — if you have a suggestion for a better name, *please include both*! It’s important to include the CSS name(s) (even if it’s not the best name) because this is what will help us find the component in our code.
 
-_- How do I know what’s a component?_
+### _How do I know what’s a component?_
 
 > Generally, a component will be a visual element which occurs repeatedly on the website (like a special button, a dropdown menu, a box containing download options, etc)
+
+### _How do I add a screenshot!?_
+
+This is actually kind of a hack, sorry! You can't drag screenshots directly into this document. Here's what I do:
+1. Open a new window to http://github.com/internetarchive/iaux/issues/new
+2. The Issues UI **does** allow you to drag a image into the comment section of the issue!
+3. When you drag and drop your screenshot into the issue, it should appear as something like `![Screen Shot 2019-03-25 at 10 50 00AMPDT](https://user-images.githubusercontent.com/978325/54942862-3aaad280-4eed-11e9-8f53-04e734db45ce.png)`
+4. Copy this snippet and paste it into this Design Pattern Library in the appropriate section for the component you are documenting.
+
+## Components of Archive.org
+
+### Search Results
+
+**`searchResultCard--collection`**
+
+It's current css classes are `item-ia` and `collection-ia`
