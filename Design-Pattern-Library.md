@@ -75,12 +75,13 @@ Screens less than equal to 991px <br>
 
 **classes:** Its current css classes are `item-ia` and `hov`
 
-**Used for:** Displaying media results in search results. Includes the [statbar](#statbar) component.
+**Used for:** Displaying media results in search results. Includes the [statbar](#statbar), [hidden-list--SIN](#hidden-list--SIN)(search by text contents or tv news captions) and [author-text](#author-text)(search by metadata) components.
 
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-25 at 11 37 10 PM](https://user-images.githubusercontent.com/30471843/54946146-754c5380-4f5d-11e9-9853-8af6d04c57b5.png)
 
+![Screen Shot 2019-03-26 at 3 07 10 AM](https://user-images.githubusercontent.com/30471843/54955773-47bed480-4f74-11e9-85af-61529c82c3aa.png)
 
 ### `statbar`
 
@@ -91,6 +92,32 @@ Screens less than equal to 991px <br>
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-26 at 2 48 03 AM](https://user-images.githubusercontent.com/30471843/54954839-a6cf1a00-4f71-11e9-8ff9-d13eed6cbdc2.png)
+
+
+### `hidden-list--sin`
+
+**classes:** Its current css classes are `hidden-lists` and `SIN` 
+
+**Used for:** Displaying text (search by text contents)/words from transcript (search by TV news captions) with search keywords. Used in the [searchResultCard--media](#searchResultCard--media) component when searched by text contents or TV news captions.
+
+**location:** https://archive.org/search.php?query=hello%20world&sin=TXT, https://archive.org/details/tv?q=hello%20world
+
+Search by text contents<br>
+![Screen Shot 2019-03-26 at 2 58 44 AM](https://user-images.githubusercontent.com/30471843/54955382-227d9680-4f73-11e9-9149-54630f0cdc36.png)<br>
+
+Search by TV news captions<br>
+![Screen Shot 2019-03-26 at 2 58 53 AM](https://user-images.githubusercontent.com/30471843/54955378-1eea0f80-4f73-11e9-933b-6522c6084873.png)<br>
+
+
+### `author-text`
+
+**classes:** Its current css classes are `by`, `C`, `C4`. 
+
+**Used for:** Displaying author names. Used in the [searchResultCard--media](#searchResultCard--media) component (search by metadata).
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 3 08 11 AM](https://user-images.githubusercontent.com/30471843/54955838-7177fb80-4f74-11e9-95a5-b82104bb309a.png)
 
 
 ### `searchResultCard--account`
