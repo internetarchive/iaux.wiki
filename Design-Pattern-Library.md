@@ -113,3 +113,38 @@ Screens less than equal to 991px <br>
 **location:** https://archive.org/search.php?query=hello%20world
 
 ![Screen Shot 2019-03-26 at 12 02 00 AM](https://user-images.githubusercontent.com/30471843/54947046-69fa2780-4f5f-11e9-9704-8bf5244dfbcd.png)
+
+
+### `search-bar`
+
+**classes:** Its current css class is `searchbar`
+
+**Used for:** Containing the search bar, go button and search options radio buttons(when searched by metadata or text-contents). Used in the [search-container](#search-container) component.
+
+**location:** https://archive.org/search.php?query=hello%20world, https://archive.org/details/tv?q=hello%20world
+
+![Screen Shot 2019-03-26 at 1 00 43 AM](https://user-images.githubusercontent.com/30471843/54948421-9bc0bd80-4f62-11e9-96a6-6f92b8c18efc.png)
+
+![Screen Shot 2019-03-26 at 1 08 58 AM](https://user-images.githubusercontent.com/30471843/54948889-c2cbbf00-4f63-11e9-95e5-6bf2dbd90c26.png)
+
+
+### `search-actions`
+
+**classes:** Its current css class is `search-actions`
+
+**Used for:** Giving a user the option to share, favourite or play all the results. Used in the [search-container](#search-container) component.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 1 03 23 AM](https://user-images.githubusercontent.com/30471843/54948572-f823dd00-4f62-11e9-9089-98263b246d2c.png)
+
+
+### `search-container`
+
+**classes:** Its current css classes are `container`, `container-ia`, `width-max` and `search-bar-section`
+
+**Used for:** Containing all search related items. Includes the [search-bar](#search-bar) and [search-actions](search-actions) components.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-03-26 at 1 08 58 AM](https://user-images.githubusercontent.com/30471843/54948961-edb61300-4f63-11e9-9e96-ba34f384f76b.png)
