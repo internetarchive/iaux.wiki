@@ -203,6 +203,51 @@ Search by TV news captions<br>
 
 ![Screen Shot 2019-03-26 at 1 10 09 AM](https://user-images.githubusercontent.com/30471843/54950631-b2b5de80-4f67-11e9-9600-095ddfa1ddc1.png)
 
+
+### `boxy--stats-summary`
+
+**classes:** Its current css classes are `boxy` and `item-stats-summary`
+
+**Used for:** Displaying the number of borrows and favourites till date
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 20 10 AM](https://user-images.githubusercontent.com/30471843/54956506-1c3ce980-4f76-11e9-8bae-4736d31f9f48.png)
+
+
+### `boxy--download-item-options`
+
+**classes:** Its current css classes are `boxy` and `item-download-options`.
+
+**Used for:** Displaying the different versions a media can be downloaded in.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 22 55 AM](https://user-images.githubusercontent.com/30471843/54956644-79d13600-4f76-11e9-873c-cc822d0ce787.png)
+
+
+### `boxy--collection-list`
+
+**classes:** Its current css classes are `boxy` and `collection-list`.
+
+**Used for:** Displaying the different collections in which the following media can be found in.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 24 52 AM](https://user-images.githubusercontent.com/30471843/54956733-bf8dfe80-4f76-11e9-9472-a7ee4be48246.png)
+
+
+### `boxy--item-upload-info`
+
+**classes:** Its current css classes are `boxy` and `item-upload-info`.
+
+**Used for:** Displaying username of uploader and date on which the media was uploaded.
+
+**location:** https://archive.org/details/libraryunquiethi00batt
+
+![Screen Shot 2019-03-26 at 3 27 01 AM](https://user-images.githubusercontent.com/30471843/54956837-0a0f7b00-4f77-11e9-9c5b-a5e8afc0d86f.png)
+
+
 ### `forum-table`
 
 **classes:** Its current css classes are `table`, `table-striped`, `table-condensed` and `table-hover`
