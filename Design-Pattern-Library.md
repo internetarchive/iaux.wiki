@@ -352,3 +352,13 @@ Search by TV news captions<br>
 **Location:**  https://archive.org/details/@mekarpeles
 
 ![Screenshot from 2019-03-26 03-35-46](https://user-images.githubusercontent.com/32803230/54957295-57401c80-4f78-11e9-8ef5-34dda0c30b44.png)
+
+### `footer`
+
+**classes:** It has CSS class `ToS`
+
+**Description:** The absolute footer of the home page
+
+**Location:**  https://archive.org/
+
+![Screenshot from 2019-03-26 03-39-04](https://user-images.githubusercontent.com/32803230/54957434-c453b200-4f78-11e9-81b0-d868130c0205.png)
