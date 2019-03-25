@@ -174,3 +174,13 @@ Search by TV news captions<br>
 **location:** https://archive.org/details/opensource_movies&tab=forum
 
 ![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
+
+### `nav-bar`
+
+**classes:** Its current css classes are `navbar`, `navbar-inverse` and `navbar-static-top`
+
+**Used for:** The top navigation bar of the website
+
+**location:** https://archive.org/
+
+![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
