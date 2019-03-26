@@ -498,7 +498,7 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 1 34 22 PM](https://user-images.githubusercontent.com/32220742/54980619-402b1a00-4fcc-11e9-838f-ac296fa4f56c.png)
 
-### `grafs about-box"`
+### `grafs about-box`
 
 **classes:**   Its current classes `grafs` and `about-box`
 
@@ -509,7 +509,7 @@ Search by TV news captions<br>
 ![Screenshot 2019-03-26 at 1 38 13 PM](https://user-images.githubusercontent.com/32220742/54980744-8c765a00-4fcc-11e9-983a-4903f0f06fcd.png)
 
 
-### `grafs about-box --ITEMS "`
+### `grafs about-box --ITEMS `
 
 **classes:**   Its current classes `grafs` and `about-box`
 
@@ -519,7 +519,7 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 1 43 02 PM](https://user-images.githubusercontent.com/32220742/54980974-3655e680-4fcd-11e9-8e47-8fa9b5ff0b56.png)
 
-### `grafs about-box --DISCONTINUED VIEWS"`
+### `grafs about-box --DISCONTINUED VIEWS`
 
 **classes:**   Its current classes `grafs` and `about-box`
 
@@ -533,7 +533,7 @@ Search by TV news captions<br>
 
 
 
-### `js-top-regions-table"`
+### `js-top-regions-table`
 
 **classes:**   Its current classes `graf`s `about-box` `js-top-regions-table`
 
