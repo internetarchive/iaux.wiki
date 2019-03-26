@@ -412,7 +412,7 @@ Search by TV news captions<br>
 
 ### `item-details-metadata --join waitlist`
 
-**classes:** Its current `classes thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
+**classes:** Its current class `tile-action` & `hidden-lists`
 
 **Used for** It is used for showing the title of the book and author name
 
