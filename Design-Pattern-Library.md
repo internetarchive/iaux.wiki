@@ -478,6 +478,16 @@ Search by TV news captions<br>
 ![Screenshot 2019-03-26 at 1 26 14 PM](https://user-images.githubusercontent.com/32220742/54980065-c5153400-4fca-11e9-9f89-870c47082695.png)
 
 
+### `about-box --collecton created on & Archivist`
+
+**classes:**   Its current classes `about-box` and inline CSS 
+
+**Used for**  It is used for showing the created date, Archivist name, and profile picture 
+
+**Location:** https://archive.org/details/etree&tab=about
+
+![Screenshot 2019-03-26 at 1 22 25 PM](https://user-images.githubusercontent.com/32220742/54980411-a82d3080-4fcb-11e9-9467-ef4cd4afe124.png)
+
 
 
 ### `footer`
