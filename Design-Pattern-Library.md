@@ -508,6 +508,31 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 1 38 13 PM](https://user-images.githubusercontent.com/32220742/54980744-8c765a00-4fcc-11e9-983a-4903f0f06fcd.png)
 
+
+### `grafs about-box --ITEMS "`
+
+**classes:**   Its current classes `grafs` and `about-box`
+
+**Used for**  It is used for showing the total items and statistics 
+
+**Location:** https://archive.org/details/etree&tab=about
+
+![Screenshot 2019-03-26 at 1 43 02 PM](https://user-images.githubusercontent.com/32220742/54980974-3655e680-4fcd-11e9-8e47-8fa9b5ff0b56.png)
+
+### `grafs about-box --DISCONTINUED VIEWS"`
+
+**classes:**   Its current classes `grafs` and `about-box`
+
+**Used for**  It is used for showing the total DISCONTINUED VIEWS and statistics 
+
+**Location:** https://archive.org/details/etree&tab=about
+
+![Screenshot 2019-03-26 at 1 44 20 PM](https://user-images.githubusercontent.com/32220742/54981020-4f5e9780-4fcd-11e9-8323-2b51b8ef695b.png)
+
+
+
+
+
 ### `js-top-regions-table"`
 
 **classes:**   Its current classes `graf`s `about-box` `js-top-regions-table`
