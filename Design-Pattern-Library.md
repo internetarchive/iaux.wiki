@@ -488,6 +488,16 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 1 22 25 PM](https://user-images.githubusercontent.com/32220742/54980411-a82d3080-4fcb-11e9-9467-ef4cd4afe124.png)
 
+### `about-box --ADDITIONAL CONTRIBUTORS`
+
+**classes:**   Its current classes `about-box` and `items_list person`
+
+**Used for**  It is used for showing the ADDITIONAL CONTRIBUTORS 
+
+**Location:** https://archive.org/details/etree&tab=about
+
+![Screenshot 2019-03-26 at 1 34 22 PM](https://user-images.githubusercontent.com/32220742/54980619-402b1a00-4fcc-11e9-838f-ac296fa4f56c.png)
+
 
 
 ### `footer`
