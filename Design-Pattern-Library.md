@@ -546,6 +546,20 @@ Search by TV news captions<br>
 
 
 
+### `fav-share-flag card`
+
+**classes:**  Its current class is thats-right col-sm-4 col-sm-push-8
+
+**Description:** It is used to mark favorite, share and flag a particular post
+
+**Location:**  https://archive.org/details/electricsheep-flock-244-32500-2
+
+![Screenshot (81)](https://user-images.githubusercontent.com/40741643/55015941-cd459180-5013-11e9-8498-daab8b34ae30.png)
+
+
+
+
+
 ### `footer`
 
 **classes:** It has CSS class `ToS`
