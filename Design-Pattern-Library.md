@@ -424,7 +424,9 @@ Search by TV news captions<br>
 ### `Book Title and Author Name`
 
 **classes:**  Its current classes `thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
+
 **Used for**  It is used for showing the title of the book and author name
+
 **Location:** https://archive.org/details/libraryunquiethi00batt#maincontent
 
 
