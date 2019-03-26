@@ -466,6 +466,16 @@ Search by TV news captions<br>
 ![Screenshot 2019-03-26 at 1 16 07 PM](https://user-images.githubusercontent.com/32220742/54979755-03f6ba00-4fca-11e9-8cac-a5e50da80d4b.png)
 
 
+### `about-box --collecton description`
+
+**classes:**   Its current classes `about-box`
+
+**Used for**  It is used to give the full description of the collection
+
+**Location:** https://archive.org/details/etree&tab=about
+
+
+![Screenshot 2019-03-26 at 1 26 14 PM](https://user-images.githubusercontent.com/32220742/54980065-c5153400-4fca-11e9-9f89-870c47082695.png)
 
 
 
