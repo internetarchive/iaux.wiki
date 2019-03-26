@@ -410,7 +410,7 @@ Search by TV news captions<br>
 ![Screenshot from 2019-03-26 03-35-46](https://user-images.githubusercontent.com/32803230/54957295-57401c80-4f78-11e9-8ef5-34dda0c30b44.png)
 
 
-### `Join Waitlist`
+### `item-details-metadata --join waitlist`
 
 **classes:** Its current `classes thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
 
@@ -421,7 +421,7 @@ Search by TV news captions<br>
 ![Screenshot 2019-03-26 at 11 41 25 AM](https://user-images.githubusercontent.com/32220742/54975643-c12ee500-4fbd-11e9-8a08-86eb8fcdc50f.png)
 
 
-### `Book Title and Author Name`
+### `item-details-metadata --book and author name`
 
 **classes:**  Its current classes `thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
 
@@ -432,7 +432,7 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 11 55 55 AM](https://user-images.githubusercontent.com/32220742/54976178-8a59ce80-4fbf-11e9-9d61-1d63e5db7194.png)
 
-### `Details about the book`
+### `item-details-metadata --detals of the book`
 
 **classes:**  Its current classes  `thats-left` and  `item-details-metadata`
 
@@ -442,7 +442,7 @@ Search by TV news captions<br>
 
 ![Screenshot_2019-03-26 Library Matthew Battles Free Download, Borrow, and Streaming Internet Archive](https://user-images.githubusercontent.com/32220742/54977445-5ed8e300-4fc3-11e9-9708-a8ef985b66f0.png)
 
-### `Welcome component of any collection`
+### `welcome-left -- welcome part of the collection`
 
 **classes:**   Its current classes `welcome-left`
 
