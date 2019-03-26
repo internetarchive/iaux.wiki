@@ -409,6 +409,18 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 03-35-46](https://user-images.githubusercontent.com/32803230/54957295-57401c80-4f78-11e9-8ef5-34dda0c30b44.png)
 
+
+### `Join Waitlist`
+
+**classes:** Its current classes `tile-action` and `hidden-lists`
+
+**Used for** It is used for Joining Waitlist for borrowing book
+
+**Location:**  https://archive.org/details/inlibrary
+
+![Screenshot 2019-03-26 at 11 41 25 AM](https://user-images.githubusercontent.com/32220742/54975643-c12ee500-4fbd-11e9-8a08-86eb8fcdc50f.png)
+
+
 ### `footer`
 
 **classes:** It has CSS class `ToS`
