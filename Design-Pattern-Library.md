@@ -446,10 +446,25 @@ Search by TV news captions<br>
 
 **classes:**   Its current classes `welcome-left`
 
+
 **Used for**  It is used for showing the heading part of any collection. It includes the title of the collection, the logo of the collection and short description
 
+**Location:** https://archive.org/details/librivoxaudio
 
 ![Screenshot 2019-03-26 at 1 04 51 PM](https://user-images.githubusercontent.com/32220742/54979041-153ec700-4fc8-11e9-9e3e-25d82db0371a.png)
+
+
+### `activity-box`
+
+**classes:**   Its current classes `activity-box`
+
+**Used for**  It is used to show the activity of any collection
+
+**Location:** https://archive.org/details/etree&tab=about
+
+
+![Screenshot 2019-03-26 at 1 16 07 PM](https://user-images.githubusercontent.com/32220742/54979755-03f6ba00-4fca-11e9-8cac-a5e50da80d4b.png)
+
 
 
 
