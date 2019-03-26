@@ -442,6 +442,14 @@ Search by TV news captions<br>
 
 ![Screenshot_2019-03-26 Library Matthew Battles Free Download, Borrow, and Streaming Internet Archive](https://user-images.githubusercontent.com/32220742/54977445-5ed8e300-4fc3-11e9-9708-a8ef985b66f0.png)
 
+### `Welcome component of any collection`
+
+**classes:**   Its current classes `welcome-left`
+
+**Used for**  It is used for showing the heading part of any collection. It includes the title of the collection, the logo of the collection and short description
+
+
+![Screenshot 2019-03-26 at 1 04 51 PM](https://user-images.githubusercontent.com/32220742/54979041-153ec700-4fc8-11e9-9e3e-25d82db0371a.png)
 
 
 
