@@ -432,6 +432,18 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 11 55 55 AM](https://user-images.githubusercontent.com/32220742/54976178-8a59ce80-4fbf-11e9-9d61-1d63e5db7194.png)
 
+### `Details about the book`
+
+**classes:**  Its current classes  `thats-left` and  `item-details-metadata`
+
+**Used for** It is used for showing the details about the book. That include publication data, publisher, language, ISBN and so on
+
+**Location:** https://archive.org/details/libraryunquiethi00batt#maincontent
+
+![Screenshot_2019-03-26 Library Matthew Battles Free Download, Borrow, and Streaming Internet Archive](https://user-images.githubusercontent.com/32220742/54977445-5ed8e300-4fc3-11e9-9708-a8ef985b66f0.png)
+
+
+
 
 
 
