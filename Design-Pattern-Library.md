@@ -410,7 +410,7 @@ Search by TV news captions<br>
 ![Screenshot from 2019-03-26 03-35-46](https://user-images.githubusercontent.com/32803230/54957295-57401c80-4f78-11e9-8ef5-34dda0c30b44.png)
 
 
-### `item-details-metadata --join waitlist`
+### `tile-action & hidden-lists --join waitlist`
 
 **classes:** Its current class `tile-action` & `hidden-lists`
 
