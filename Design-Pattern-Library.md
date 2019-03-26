@@ -508,6 +508,15 @@ Search by TV news captions<br>
 
 ![Screenshot 2019-03-26 at 1 38 13 PM](https://user-images.githubusercontent.com/32220742/54980744-8c765a00-4fcc-11e9-983a-4903f0f06fcd.png)
 
+### `js-top-regions-table"`
+
+**classes:**   Its current classes `graf`s `about-box` `js-top-regions-table`
+
+**Used for**  It is used for showing top regions of last 30 lats 
+
+**Location:** https://archive.org/details/etree&tab=about
+
+![Screenshot 2019-03-26 at 1 40 05 PM](https://user-images.githubusercontent.com/32220742/54980860-e4ad5c00-4fcc-11e9-8b42-77e6833ba6b3.png)
 
 
 
