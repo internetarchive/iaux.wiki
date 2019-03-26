@@ -412,13 +412,25 @@ Search by TV news captions<br>
 
 ### `Join Waitlist`
 
-**classes:** Its current classes `tile-action` and `hidden-lists`
+**classes:** Its current `classes thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
 
-**Used for** It is used for Joining Waitlist for borrowing book
+**Used for** It is used for showing the title of the book and author name
 
 **Location:**  https://archive.org/details/inlibrary
 
 ![Screenshot 2019-03-26 at 11 41 25 AM](https://user-images.githubusercontent.com/32220742/54975643-c12ee500-4fbd-11e9-8a08-86eb8fcdc50f.png)
+
+
+### `Book Title and Author Name`
+
+**classes:**  Its current classes `thats-left` , `item-details-metadata`, `col-sm-8 col-sm-pull-4`
+**Used for**  It is used for showing the title of the book and author name
+**Location:** https://archive.org/details/libraryunquiethi00batt#maincontent
+
+
+![Screenshot 2019-03-26 at 11 55 55 AM](https://user-images.githubusercontent.com/32220742/54976178-8a59ce80-4fbf-11e9-9d61-1d63e5db7194.png)
+
+
 
 
 ### `footer`
