@@ -392,7 +392,8 @@ Search by TV news captions<br>
 
 **Mobile**
 
-![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/55109113-0c024700-50fb-11e9-9c3c-7c9b71da048f.png)
+![Screenshot from 2019-03-28 01-36-24](https://user-images.githubusercontent.com/32803230/55109509-05c09a80-50fc-11e9-99a9-44e3623c200e.png)
+
 
 ### `nav-tophat`
 
