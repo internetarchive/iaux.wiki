@@ -361,9 +361,12 @@ Search by TV news captions<br>
 **Used for:** The top navigation bar of the website
 
 **location:** https://archive.org/
+
 **Desktop**
 
 ![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
+
+
 
 
 
@@ -402,8 +405,13 @@ Search by TV news captions<br>
 **Used for:** The top section of navbar. This is visible on clicking any icon on navbar-main
 
 **location:** https://archive.org/
+**Desktop**
 
 ![Screenshot from 2019-03-26 01-59-52](https://user-images.githubusercontent.com/32803230/54951982-e80ffb80-4f6a-11e9-8f8a-cc3a20b3d9fc.png)
+
+**Mobile**
+
+![Screenshot from 2019-03-28 01-54-47](https://user-images.githubusercontent.com/32803230/55109750-8b444a80-50fc-11e9-967f-df244f0f4d5d.png)
 
 ### `welcome-container`
 
