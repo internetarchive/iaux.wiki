@@ -322,7 +322,13 @@ Search by TV news captions<br>
 
 **location:** https://archive.org/details/opensource_movies&tab=forum
 
+**Desktop**
+
 ![Screenshot from 2019-03-26 01-35-28](https://user-images.githubusercontent.com/32803230/54950572-90bc5c00-4f67-11e9-82fa-c2603cab221c.png)
+
+**Mobile**
+
+![Screenshot from 2019-03-28 01-38-43](https://user-images.githubusercontent.com/32803230/55108991-c5145180-50fa-11e9-8726-9d18131724a4.png)
 
 ### `range-Maker`
 
@@ -355,8 +361,13 @@ Search by TV news captions<br>
 **Used for:** The top navigation bar of the website
 
 **location:** https://archive.org/
+**Desktop**
 
 ![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
+
+**Mobile**
+
+![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/55109113-0c024700-50fb-11e9-9c3c-7c9b71da048f.png)
 
 ### `nav-about`
 
@@ -377,7 +388,10 @@ Search by TV news captions<br>
 
 **location:** https://archive.org/
 
+**Desktop**
+
 ![Screenshot from 2019-03-26 01-58-21](https://user-images.githubusercontent.com/32803230/54951888-b26b1280-4f6a-11e9-9f80-670b94abc74d.png)
+
 
 ### `nav-tophat`
 
