@@ -421,7 +421,14 @@ Search by TV news captions<br>
 
 **Location:**  https://archive.org/details/@mekarpeles
 
+**Desktop**
+
 ![Screenshot from 2019-03-26 03-15-17](https://user-images.githubusercontent.com/32803230/54956252-886b1d80-4f75-11e9-8334-5cc52b842889.png)
+
+**Mobile**
+
+![Screenshot from 2019-03-28 02-01-36](https://user-images.githubusercontent.com/32803230/55110179-7caa6300-50fd-11e9-98f1-2f5a055b105d.png)
+
 
 ### `details-table`
 
