@@ -365,9 +365,7 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/54951106-d7f71c80-4f68-11e9-942c-bc73a64b4f43.png)
 
-**Mobile**
 
-![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/55109113-0c024700-50fb-11e9-9c3c-7c9b71da048f.png)
 
 ### `nav-about`
 
@@ -392,6 +390,9 @@ Search by TV news captions<br>
 
 ![Screenshot from 2019-03-26 01-58-21](https://user-images.githubusercontent.com/32803230/54951888-b26b1280-4f6a-11e9-9f80-670b94abc74d.png)
 
+**Mobile**
+
+![Screenshot from 2019-03-26 01-44-51](https://user-images.githubusercontent.com/32803230/55109113-0c024700-50fb-11e9-9c3c-7c9b71da048f.png)
 
 ### `nav-tophat`
 
