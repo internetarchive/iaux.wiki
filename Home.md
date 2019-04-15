@@ -25,9 +25,7 @@ As tasks start to take shape and are ready to be worked on, we will add them to 
 The things you make won't always end up on the site. Sometimes we will have tasks to specifically create prototypes and variants. Some tasks will focus on maintaining a healthy, easy to use codebase. With that said, we appreciate your help and will do our best to give you the credit that you deserve.
 
 ## Code of Conduct
-We take cultivating a positive and encouraging environment seriously around here.  As part of our community, we would like to see kindness when communicating with one another.  The golden rule, treat others the way you want to be treated, is the one we follow.
-
-If there is a problem in any way, ping one of us, so that we may address it.
+We take cultivating a positive and encouraging environment seriously. Please see our [Code of Conduct](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md).
 
 ## License
 The IAUX project is under the [AGPL-3 license.](https://opensource.org/licenses/AGPL-3.0)
