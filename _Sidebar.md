@@ -1,7 +1,7 @@
 * **[Home](Home)**
 * **Developer Resources**
   * [Getting Started](Getting-Started)
-  * [Tutorial: Developing a Sample Component](Tutorial-Developing-a-Component)
+    * [Tutorial: Developing a Sample Component](Tutorial-Developing-a-Component)
   * [Software Development Process](Software-Development-Process)
     * [Issue Labels](Issue-Labels)
   * [Roadmap](Roadmap)
