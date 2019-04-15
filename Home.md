@@ -25,7 +25,7 @@ As tasks start to take shape and are ready to be worked on, we will add them to 
 The things you make won't always end up on the site. Sometimes we will have tasks to specifically create prototypes and variants. Some tasks will focus on maintaining a healthy, easy to use codebase. With that said, we appreciate your help and will do our best to give you the credit that you deserve.
 
 ## Code of Conduct
-We take cultivating a positive and encouraging environment seriously. Please see our [Code of Conduct](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md).
+We take cultivating a positive and encouraging environment seriously. Please [see our Code of Conduct.](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md)
 
 ## License
-[View our license file](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
+[View our license file.](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
