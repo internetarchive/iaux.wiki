@@ -28,4 +28,4 @@ The things you make won't always end up on the site. Sometimes we will have task
 We take cultivating a positive and encouraging environment seriously. Please see our [Code of Conduct](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md).
 
 ## License
-The IAUX project is under the [AGPL-3 license.](https://opensource.org/licenses/AGPL-3.0)
+[View our license file](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
