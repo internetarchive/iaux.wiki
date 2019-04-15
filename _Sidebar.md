@@ -1,2 +1,13 @@
 * **[Home](Home)**
-* **[Design Pattern Library](Design-Pattern-Library)**
+* **Developer Resources**
+  * [Getting Started](Getting-Started)
+  * [Tutorial: Developing a Sample Component](Tutorial-Developing-a-Component)
+  * [Software Development Process](Software-Development-Process)
+    * [Issue Labels](Issue-Labels)
+  * [Roadmap](Roadmap)
+  * **References**
+    * [IA JS Client](IA-JS-Client)
+    * [Using Storybook](Using-Storybook)
+* **Design Resources**
+  * **[Design Pattern Library](Design-Pattern-Library)**
+* [FAQ](FAQ)
