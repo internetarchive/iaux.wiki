@@ -1,11 +1,13 @@
 Welcome to the Internet Archive's IAUX wiki!
 
 ## About
+
 IAUX is a component platform for developing front-end components & utilities principally for use on [Archive.org](https://archive.org/). It allows for fast prototyping in a front-end-centric environment, as we experiment and imagine different experiences for our users.
 
 Thanks for your patience, as we are just getting started.  We are glad that you are a part of our journey.
 
 ## How we communicate
+
 **Slack** - For active contributors, we have a by-invitation Slack channel.
 
 **GitHub Issues** - We are currently prioritizing what to do next, and this will be reflected on the [Github Project Board.](https://github.com/internetarchive/iaux/projects/1) We definitely need your help getting this repo in tip-top shape. Please create GitHub Issues for problems that you find, and once we get our processes more defined, we will be able to reply to them more quickly.
@@ -17,15 +19,13 @@ Thanks for your patience, as we are just getting started.  We are glad that you 
 Please contact (teamux at archive dot org) if you are interested in joining our Slack channel and/or want to join us for Friday lunch.
 
 ## Contributing
-Looking for an easy way to get started and contribute to [Archive.org?](https://archive.org/) Help us document the existing UI components on [Archive.org](https://archive.org/) in the [Design Pattern Library.](Design-Pattern-Library)
 
-As tasks start to take shape and are ready to be worked on, we will add them to the [Project Board.](https://github.com/internetarchive/iaux/projects/1) Feel free to begin any task in the "To Do" column that you feel you have the skills for.
-
-### Contribution expectations
-The things you make won't always end up on the site. Sometimes we will have tasks to specifically create prototypes and variants. Some tasks will focus on maintaining a healthy, easy to use codebase. With that said, we appreciate your help and will do our best to give you the credit that you deserve.
+Please [see our guide to contributing.](https://github.com/internetarchive/iaux/blob/master/CONTRIBUTING.md)
 
 ## Code of Conduct
+
 We take cultivating a positive and encouraging environment seriously. Please [see our Code of Conduct.](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md)
 
 ## License
-[View our license file.](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
+
+[See our license file.](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
