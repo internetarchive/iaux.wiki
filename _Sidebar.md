@@ -10,4 +10,5 @@
     * [Using Storybook](Using-Storybook)
 * **Design Resources**
   * **[Design Pattern Library](Design-Pattern-Library)**
+  * **[Design Proposals](Design-Proposals)**
 * [FAQ](FAQ)
