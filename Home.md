@@ -25,7 +25,3 @@ Please [see our guide to contributing.](https://github.com/internetarchive/iaux/
 ## Code of Conduct
 
 We take cultivating a positive and encouraging environment seriously. Please [see our Code of Conduct.](https://github.com/internetarchive/iaux/blob/master/CODE_OF_CONDUCT.md)
-
-## License
-
-[See our license file.](https://github.com/internetarchive/iaux/blob/master/LICENSE.md)
