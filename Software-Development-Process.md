@@ -1,5 +1,3 @@
-# Software Development Process
-
 ## Submitting Issues
 
 When submitting issues in GitHub, choose an appropriate issue type and fill out the corresponding template. Be as complete as you can.
