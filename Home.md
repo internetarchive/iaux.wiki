@@ -14,7 +14,7 @@ Thanks for your patience, as we are just getting started.  We are glad that you 
 
 **Office Hours** - Every Tuesday from 10:30 to 11:30 am, San Francisco time, the Internet Archive UX Team will be available on the Slack channel for discourse, troubleshooting, collaborating, prioritizing, and hanging out.
 
-**Friday Lunch** - The Internet Archive hosts a by-invitation lunch each Friday at our headquarters at 300 Funston, San Francisco.
+**Friday Lunch** - The Internet Archive hosts a by-invitation lunch each Friday at our headquarters at 300 Funston Avenue, San Francisco.
 
 Please contact (teamux at archive dot org) if you are interested in joining our Slack channel and/or want to join us for Friday lunch.
 
