@@ -1,6 +1,13 @@
-A variety of labels may be attached to a given Issue. These labels are organized into a few different categories, listed below. Generally, a given Issue will only have one label from a given category.
+A variety of labels may be attached to a given Issue. These labels are organized into a few different categories, listed below. Generally, a given Issue will only have one label from a given category. Currently, only Issue Type is required.
 
 By convention, labels use title case, capitalizing the first letter of each word, e.g. "Design Bug".
+
+**Issue Type labels (required) **
+* `Bug` - A general problem with website functionality
+* `Design Bug` - A problem related to design, including layout or UI
+* `Feature Request` - A request for an entirely new feature
+* `Enhancement` - A request to extend/improve an existing feature
+* `Discussion` - A topic for community discussion
 
 **Status labels**
 * `Resolved: Fixed` - Used to indicate a “Bug” or “Design Bug” was fixed.
@@ -18,23 +25,6 @@ By convention, labels use title case, capitalizing the first letter of each word
 * `Needs Feedback` - Issue has potentially been addressed, but the assignee would like to solicit feedback from the community. A comment indicating the kind of feedback desired must be added to the issue.
 * `Needs Investigation` - Solution not known / requires research.
 
-**Callout labels**
-* `Blocked` - Let the community know that you need attention to continue progress
-* `Exemplary` - This issue has been handled in an exemplary way. Whenever possible, include a comment indicating why this label was added.
-* `Help Wanted` - This seems to be a standard GitHub label. It might either mean "more people welcome to work on this issue" or "please help me - but not blocked"
-
-**Issue Type labels**
-* `Bug` - A general problem with website functionality
-* `Design Bug` - A problem related to design, including layout or UI
-* `Feature Request` - A request for an entirely new feature
-* `Enhancement` - A request to extend/improve an existing feature
-* `Discussion` - A topic for community discussion
-
-**Complexity/Difficulty labels**
-* `Good First Issue` - Good issue for someone new to IAUX to handle
-* `Easy`
-* `Difficult`
-
 **Subject labels**
 * `Dev Setup` - Issue relates to setting up the development environment.
 * `Asset Building` - Issue related to webpack or static asset bundling/serving.
@@ -44,6 +34,16 @@ By convention, labels use title case, capitalizing the first letter of each word
 * `Layout Improvement` - Issue relates to the component's visual layout.
 * `Tests` - Issue relates to automated testing, e.g. unit tests or integration tests.
 * `Community` - Issue concerns the community (management, guidelines, etc.).
+
+**Complexity/Difficulty labels**
+* `Good First Issue` - Good issue for someone new to IAUX to handle
+* `Easy`
+* `Difficult`
+
+**Callout labels**
+* `Blocked` - Let the community know that you need attention to continue progress
+* `Exemplary` - This issue has been handled in an exemplary way. Whenever possible, include a comment indicating why this label was added.
+* `Help Wanted` - This seems to be a standard GitHub label. It might either mean "more people welcome to work on this issue" or "please help me - but not blocked"
 
 **Planning labels**
 * `2019 Goals`
