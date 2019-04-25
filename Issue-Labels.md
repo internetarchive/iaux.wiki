@@ -24,8 +24,8 @@ By convention, labels use title case, capitalizing the first letter of each word
 * `Help Wanted` - This seems to be a standard GitHub label. It might either mean "more people welcome to work on this issue" or "please help me - but not blocked"
 
 **Issue Type labels**
-* `Bug` - A problem with something’s implementation
-* `Design Bug` - A problem with something’s design
+* `Bug` - A general problem with website functionality
+* `Design Bug` - A problem related to design, including layout or UI
 * `Feature Request` - A request for an entirely new feature
 * `Enhancement` - A request to extend/improve an existing feature
 * `Discussion` - A topic for community discussion
