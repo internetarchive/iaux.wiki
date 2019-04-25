@@ -14,7 +14,7 @@ By convention, labels use title case, capitalizing the first letter of each word
 * `Resolved: Closed` - Issue has been addressed.
 * `Resolved: Won’t Fix` - Issue is valid, but will not be fixed. Whenever possible, a comment indicating why the issue will not be fixed should be included.
 * `Resolved: As Intended` - Issue identified is working as intended.
-* `Resolved: Duplicate Issue` - Issue is a duplicate. A comment with a link to the original issue must be included.
+* `Resolved: Duplicate` - Issue is a duplicate. A comment with a link to the original issue must be included.
 * `Resolved: Unsolved` - Issue is valid, we want to fix it, but have been unable to do so. A comment indicating why the problem is unsolved must be included.
 * `Regression` - This issue was previously “Resolved: Fixed” but is happening again. When marking an issue with “Regression” you should remove the “Resolved: Fixed” label, as this issue should be considered re-opened.
 * `Cannot Reproduce` - Issue may or may not be valid, but it could not be reproduced. Before closing an issue as “Cannot Reproduce”, be sure the steps to reproduce the problem were clear and correctly followed. If there’s any doubt, leave the issue open and message the person who opened the issue, to see if they are still experiencing the issue and/or if they have additional reproduction steps.
