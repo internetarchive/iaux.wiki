@@ -36,7 +36,7 @@ Whenever a bug is found, the first thing we do is write a regression test that w
 
 ## TODO: Remaining topics to cover:
 * Development tips
-  * Using Git/GitHub: branch names, commit messages
+  * Using Git/GitHub: using feature branches, branch names, commit messages
 * Creating Pull Requests: use of PR template, author responsibilities
 * Reviewing Pull Requests: giving feedback, reviewer responsibilities
 * Issue resolution: what happens next, integration with Archive.org code base
