@@ -39,7 +39,7 @@ By convention, labels use title case, capitalizing the first letter of each word
 * `Dev Setup` - Issue relates to setting up the development environment.
 * `Asset Building` - Issue related to webpack or static asset bundling/serving.
 * `Accessibility` - Issue relates to a lack of accessibility.
-* `Website Copy` - Text messaging needs changing.
+* `Website Text` - Website text needs changing.
 * `Colors` - Visual colors need addressing.
 * `Layout Improvement` - Issue relates to the component's visual layout.
 * `Tests` - Issue relates to automated testing, e.g. unit tests or integration tests.
