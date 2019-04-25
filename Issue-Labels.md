@@ -2,7 +2,7 @@ A variety of labels may be attached to a given Issue. These labels are organized
 
 By convention, labels use title case, capitalizing the first letter of each word, e.g. "Design Bug".
 
-**Issue Type labels (required) **
+**Issue Type labels (required)**
 * `Bug` - A general problem with website functionality
 * `Design Bug` - A problem related to design, including layout or UI
 * `Feature Request` - A request for an entirely new feature
