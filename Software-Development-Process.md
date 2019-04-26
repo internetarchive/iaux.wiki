@@ -89,6 +89,11 @@ When leaving comments in the code, generally prefix the comment with one of the 
 * `BLOCKER`: An issue that the reviewer is convinced will cause significant problems now or in the future. The PR author must read and address the issue, though they do not have to follow the reviewer's suggested solution exactly.
 * `QUESTION`: A question that has arisen for the reviewer, which, when answered by the PR author, might lead to subsequent feedback using any of the previous labels.
 
+E.g.
+```
+SUGGESTION: Use a clearer, less obscure variable name. Favor readability over brevity.
+```
+
 Generally, once code has been reviewed, the PR author should consider each point of feedback, take any needed action, and then resolve the comment in GitHub. If the author feels additional review is needed, they can request it.
 
 ## Accepting Pull Requests
