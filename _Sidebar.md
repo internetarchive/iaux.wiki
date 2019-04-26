@@ -9,6 +9,6 @@
     * [IA JS Client](IA-JS-Client)
     * [Using Storybook](Using-Storybook)
 * **Design Resources**
-  * **[Design Pattern Library](Design-Pattern-Library)**
-  * **[Design Proposals](Design-Proposals)**
+  * [Design Pattern Library](Design-Pattern-Library)
+  * [Design Proposals](Design-Proposals)
 * [FAQ](FAQ)
