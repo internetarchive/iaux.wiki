@@ -6,7 +6,7 @@
     * [Issue Labels](Issue-Labels)
   * [Roadmap](Roadmap)
   * **References**
-    * [IA JS Client](IA-JS-Client)
+    * [IA JS Client](https://github.com/internetarchive/iaux/tree/master/packages/ia-js-client)
     * [Using Storybook](Using-Storybook)
 * **Design Resources**
   * [Design Pattern Library](Design-Pattern-Library)
