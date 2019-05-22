@@ -120,6 +120,17 @@ Search by TV news captions<br>
 ![Screen Shot 2019-03-26 at 3 08 11 AM](https://user-images.githubusercontent.com/30471843/54955838-7177fb80-4f74-11e9-95a5-b82104bb309a.png)
 
 
+### `hover-image`
+
+**classes:** Its current css classes are `item-parent` and `hoverin`. 
+
+**Used for:** Displaying the collection the card is part of when a user hovers over it. Used in the [searchResultCard--media](#searchResultCard--media) component.
+
+**location:** https://archive.org/search.php?query=hello%20world
+
+![Screen Shot 2019-05-22 at 11 57 30 PM](https://user-images.githubusercontent.com/30471843/58199165-857a7800-7ced-11e9-8d4d-a2353ee51d0e.png)
+
+
 ### `searchResultCard--account`
 
 **classes:** Its current css classes are `item-ia` and `account-ia`
