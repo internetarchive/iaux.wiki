@@ -41,6 +41,12 @@ We follow the [AirBNB styleguide for Javascript.](https://github.com/airbnb/java
 
 Where no styleguide is explicitly stated, follow the prevailing style in an existing file or ask a core committer or the community when creating a new file.
 
+### Write Unit Tests
+
+In React:
+Currently, we have the most minimal setup for unit tests in React.  Moving forward, we will need to expand it according to this Issue's details: https://github.com/internetarchive/iaux/issues/226
+Please ping us if you are excited to help us get to a better testing ecosystem around our React components.
+
 ### Write Automated Tests
 
 Good automated tests are *part of* good code. We encourage Test-Driven Design (TDD), whether or not tests are written first. i.e. When designing new code, make sure that you are doing so in such a way that the code will be easy to test.
