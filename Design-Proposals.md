@@ -13,6 +13,7 @@ Also another thing is the collection cell under mediatypes. is collections a med
 thanks
 
 
+///////////////
 
 -USEABILITY DESIGN
 
@@ -26,3 +27,5 @@ Some groups of people that this negatively impact are:
 **people who are color blind
 
 **people who have problem seeing the marginal borders.
+
+Thanks
