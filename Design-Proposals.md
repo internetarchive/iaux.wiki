@@ -1,6 +1,7 @@
 If you have a suggestion for a new UX/UI component, please feel free to scan down this page, and if you don't already see it, describe it here. Rough wireframes or screenshots welcome!
 
 
+-USABILITY
 
 Hi! this is my first post and i hope i am in the right place to add this.
 
@@ -13,19 +14,15 @@ Also another thing is the collection cell under mediatypes. is collections a med
 thanks
 
 
-///////////////
+-USEABILITY
 
--USEABILITY DESIGN
+The new UI for books removed the 'borrrow' and 'waitlist' buttons and replaced them with a color code around the book title image.
 
-There has been a lot of micro adjustments to the UI in the past month. While i do not know exatly the end goal of IA i cannot give meaningful suggestions. However, as it stand right now the UI has several issues.
-
-For example when searching books the "borrow" and "waitlist" bottons are no longer there. It was replaced by a color wrapping around the book front page image.
-
-Some groups of people that this negatively impact are:
+This might not be helpful for
 
 
 **people who are color blind
 
-**people who have problem seeing the marginal borders.
+**people who have problem seeing the marginal colored borders.
 
-Thanks
+Thanks!
