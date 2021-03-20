@@ -16,7 +16,7 @@ Thanks for your patience, as we are just getting started.  We are glad that you 
 
 **Friday Lunch** - The Internet Archive hosts a by-invitation lunch each Friday at our headquarters at 300 Funston Avenue, San Francisco.
 
-Please contact (teamux at archive dot org) if you are interested in joining our Slack channel and/or want to join us for Friday lunch.
+Please contact teamux@archive.org if you are interested in joining our Slack channel and/or want to join us for Friday lunch.
 
 ## Contributing
 
